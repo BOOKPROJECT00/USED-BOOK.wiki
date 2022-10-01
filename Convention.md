@@ -21,7 +21,8 @@
 * 클래스명: 케밥케이스(kebab -case),
   * 예시) class= "section-product"
 * 변수명, 함수명: 카멜케이스(camelCase),
-  * 예시) let userName = "jayss" function addTodo() {... }
+  * 예시) let userName = "jayss"
+  * 예시) function addTodo() {... }
 * 상수: 영문 대문자 스네이크케이스(SNAKE_CASE),
   * 예시) const API_KEY = "@!*#&%"
 * 뷰파일명: 파스칼케이스(PascalCase)
